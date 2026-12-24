@@ -72,7 +72,7 @@ My background in web development means I design IAM for the people who use it as
 | Project | What it is |
 |---|---|
 | [IAM Learning Journey](https://github.com/khalid-akhss19/Identity-and-Access-Management-Learning-Journey) | 29-day series on IAM fundamentals: IGA, PAM, SSO, SAML, OAuth/OIDC, SCIM, Active Directory and more |
-| [Okta OIDC React Demo](https://github.com/khalid-akhss19/okta-oidc-react-demo-) | React single-page app that signs users in with Okta using OpenID Connect and PKCE |
+| [Okta OIDC React Demo](https://github.com/khalid-akhss19/okta-oidc-react-demo) | React single-page app that signs users in with Okta using OpenID Connect and PKCE |
 | [Okta MCP Server](https://github.com/khalid-akhss19/okta-mcp-server) | Fork of Okta's self-hosted MCP server for managing Okta through AI agents |
 | [SailPoint IIQ Governance Framework](https://github.com/khalid-akhss19/sailpoint-iiq-governance-framework) | Fork of SailPoint IdentityIQ rules, mock contexts and governance patterns |
 | [Portfolio](https://github.com/khalid-akhss19/portfolio) | My IAM consultant portfolio, live at [khalidhussain.live](https://khalidhussain.live) |
